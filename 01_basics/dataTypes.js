@@ -14,5 +14,4 @@ let isLoggedIn = true;
 
 
 // objects
-console.log(typeof "23");
-
+console.log(typeof "23")
