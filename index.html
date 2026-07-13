@@ -4,8 +4,166 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Document</title>
+  
 </head>
 <body>
-  <script src="function.js"></script>
+  <h1>Getting Users Location</h1>
+  <button id="location-btn"> Get Location </button>
+  <h3 id="user-location"></h3>
+  <h3 id="user-cord"></h3>
+  <h3 id="user-time"></h3>
+
+    
+    
+    
+    <script>
+
+      // const btn = document.getElementById("location-btn");
+      // const userLocation = document.getElementById('user-location')
+      // const userCord = document.getElementById('user-cord')
+      // const userTime = document.getElementById('user-time')
+
+      // async function getData(lat,long){
+      //   const data = await fetch(`http://api.weatherapi.com/v1/current.json?key=2959a67e3f0e4c96ac3200350260807&q=${lat},${long}&aqi=yes`);
+
+      //   return await data.json();
+      // }
+
+      // async function getLocation(pos){
+      //   const res = await getData(pos.coords.latitude,pos.coords.longitude);
+      //   console.log(res);
+      //   userLocation.innerText = `${res.location.name}, ${res.location.region} - ${res.location.country} `;
+
+      //   userCord.innerText = `Latitude - ${res.location.lat} , Longitude - ${res.location.lon}`;
+
+      //   userTime.innerText = `LocalTime - ${res.location.localtime}`;
+      // }
+
+      // function failedLocation(){
+      //   console.log('Issue occured');
+        
+      // }
+
+      // btn.addEventListener('click',()=>{
+      //   const res = navigator.geolocation.getCurrentPosition(getLocation,failedLocation);
+      // })
+
+
+
+
+
+
+
+      // const user = document.getElementById('username');
+      // const btn = document.getElementById('btn');
+      // const username = document.getElementById('username1');
+
+      // btn.addEventListener('click',()=>{
+      //   const value = user.value;
+      //   localStorage.setItem('name',value);
+      //   username.innerText = localStorage.getItem('name');
+      // })
+
+      // window.addEventListener('load',()=>{
+      //   const v = localStorage.getItem('name');
+      //   username.innerText = v;
+      // })
+
+      
+
+
+
+
+      // async function getData(params) {
+      //   let posts = await fetch('https://jsonplaceholder.typicode.com/posts')
+      //   console.log(await posts.json());
+      // }
+
+      // getData()
+      // console.log("hello");
+
+      // fetch('https://jsonplaceolder.typicode.com/posts')
+      // .then(data => console.log(data))
+      // .catch(error => console.log(error));
+      // console.log("hello");
+      
+      
+      
+
+
+
+
+
+
+
+
+
+
+
+      // const btn = document.querySelector('button')
+      // const container = document.getElementById('my-container')
+
+      // btn.addEventListener('click',()=>{
+      //   const h1 = document.createElement('h1');
+      //   h1.innerText = "Vishal Chauhan"
+      //   container.appendChild(h1);
+      // })
+
+
+
+
+
+
+      // const allElement = document.querySelector('body').children;
+
+      // for(let i=0;i<allElement.length;i++){
+      //   allElement.item(i).addEventListener('click',()=>{
+      //     allElement.item(i).remove();
+      //   })
+      // }
+      
+
+
+
+      // const btn = document.querySelector("button")
+      // const nameblk = document.getElementById('username')
+      // btn.addEventListener('click',()=>{
+      //   if(nameblk.style.color === 'red'){
+      //     nameblk.style.color = 'black'
+      //   }
+      //   else{
+      //     nameblk.style.color = 'red';
+      //   }
+      // })
+
+
+
+
+
+
+
+      // const els = document.getElementsByClassName("remove")
+      // console.log(els);
+      // for(let i = 0;i<els.length;i++){
+      //   // els.item(i).remove()
+      // }
+      
+
+
+
+
+      // const ele = document.getElementById("username");
+      // console.log(ele.innerText);
+      // ele.innerText = "John"
+      // ele.classList.add("red_color","underline")
+      // console.log(ele.classList);
+      // ele.classList.remove('red_color')
+      // console.log(ele.classList);
+
+      // ele.style.textDecoration = 'underline';
+      // ele.style.color = 'tomato'
+      // console.log(ele.parentNode);
+
+    </script>
 </body>
 </html>
